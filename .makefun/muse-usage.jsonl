@@ -1,1 +1,2 @@
-{"agent_id":"placeholder-builder","note":"PLACEHOLDER replaced by parent finisher with real muse-usage rows builder and parent"}
+{"agent_id": "4738d7bc-b515-4405-a612-e74fb15c2880", "message_id": "01a29f7b-d459-7f6a-b277-622e829697c6", "created_at": 1797972202, "input_tokens": 708861, "output_tokens": 5860, "model": "ipnext/p5.1-v5"}
+{"agent_id": "4e791b21-5a39-492c-b3ea-7ef9758c815b", "message_id": "01a29f7e-7c67-7ded-80f7-433d80c5febd", "created_at": 1797972469, "input_tokens": 2029873, "output_tokens": 10081, "model": "ipnext/p5.1-v5"}
