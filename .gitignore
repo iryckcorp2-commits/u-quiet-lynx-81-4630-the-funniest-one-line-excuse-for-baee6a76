@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+output/
+transcripts.tar.gz
+wallet.json
+.env
+.DS_Store
