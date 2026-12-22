@@ -29,6 +29,7 @@ jobs:
 
       - name: Run entry and check gate
         run: |
+          sudo mkdir -p /output && sudo chmod 777 /output
           python3 main.py
           python3 - <<'PY'
           from pathlib import Path
